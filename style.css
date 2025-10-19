@@ -1,0 +1,90 @@
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  background: #414040;
+  color: white;
+  font-family: Arial, sans-serif;
+  overflow: hidden;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+#rules-screen {
+  background: #585050;
+  padding: 30px 50px;
+  border-radius: 12px;
+  max-width: 400px;
+  text-align: center;
+  box-shadow: 0 0 15px rgb(49, 117, 119);
+}
+
+#rules-screen h1 {
+  margin-bottom: 20px;
+  color: #0f0;
+}
+
+#rules-screen ul {
+  text-align: left;
+  margin-bottom: 25px;
+  line-height: 1.5;
+}
+
+#rules-screen button {
+  background: rgb(47, 75, 83);
+  border: none;
+  padding: 12px 25px;
+  font-size: 1.1rem;
+  color: black;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+#rules-screen button:hover {
+  background: #142835;
+}
+
+
+#game {
+  position: relative;
+  width: 100vw;
+  height: 100vh;
+  background-color: #222;
+  display: block;
+}
+
+#player {
+  position: absolute;
+  bottom: 20px;
+  left: 50%;
+  width: 60px;
+  height: 20px;
+  background: rgb(7, 120, 185);
+  transform: translateX(-50%);
+}
+
+.bullet {
+  position: absolute;
+  width: 5px;
+  height: 10px;
+  background: white;
+}
+
+.enemy {
+  position: absolute;
+  width: 40px;
+  height: 40px;
+  background: rgb(12, 88, 133);
+  top: 0;
+}
+
+#hud {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  font-size: 1.2rem;
+}

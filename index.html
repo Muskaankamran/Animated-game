@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Shooting Game</title>
+  <link rel="stylesheet" href="style.css" />
+  <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+</head>
+<body>
+  <div id="rules-screen">
+    <h1>Game Rules</h1>
+    <ul>
+      <li>Use Left and Right arrow keys to move the green player bar.</li>
+      <li>Press Spacebar to shoot bullets upwards.</li>
+      <li>Shoot red enemies before they reach the bottom.</li>
+      <li>You have 3 lives. Each enemy reaching bottom costs 1 life.</li>
+      <li>Game ends when you lose all lives. Try to score as much as possible!</li>
+    </ul>
+    <button id="start-btn">Start Game</button>
+  </div>
+
+  <div id="game" style="display:none;">
+    <div id="player"></div>
+    <div id="hud">
+      Score: <span id="score">0</span> | Lives: <span id="lives">3</span>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
